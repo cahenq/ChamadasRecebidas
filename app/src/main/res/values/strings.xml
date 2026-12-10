@@ -1,0 +1,23 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <string name="app_name">Chamadas recebidas</string>
+    <string name="empty_list">Nenhuma chamada recebida.</string>
+    <string name="permissions_message">Autorize o acesso ao telefone e ao registro de chamadas para identificar os números recebidos.</string>
+    <string name="permissions_button">Conceder permissões</string>
+    <string name="edit">Editar</string>
+    <string name="delete">Excluir</string>
+    <string name="edit_description">Editar contato %1$s</string>
+    <string name="delete_description">Excluir contato %1$s</string>
+    <string name="edit_contact">Editar contato</string>
+    <string name="delete_contact">Excluir registro?</string>
+    <string name="confirm_delete">O número %1$s, o nome e a contagem de ligações serão removidos.</string>
+    <string name="contact_name">Nome do contato</string>
+    <string name="name_required">Digite um nome.</string>
+    <string name="cancel">Cancelar</string>
+    <string name="save">Salvar</string>
+
+    <plurals name="call_count">
+        <item quantity="one">%1$d ligação</item>
+        <item quantity="other">%1$d ligações</item>
+    </plurals>
+</resources>
